@@ -18,7 +18,7 @@ Most medicines are organic molecules. They fall into two main groups. The first 
 Medicinal chemistry is closely related to pharmaceutical chemistry. Medicinal chemistry focuses on discovering and optimizing active compounds. Pharmaceutical chemistry focuses on the quality, stability, and performance of drug substances and final products. Both fields contribute to the development of medicines that are suitable for clinical use.
 
 Core Functions of Medicinal Chemistry Services
-![Refining Molecules for Clinical Development](<img width="2048" height="1365" alt="image" src="https://github.com/user-attachments/assets/81494b4b-6363-402f-8cd3-d9cc7b5b62f5" />)
+![Refining Molecules for Clinical Development](https://github.com/user-attachments/assets/81494b4b-6363-402f-8cd3-d9cc7b5b62f5)
 
 
 At its core, medicinal chemistry is about refining ideas into molecules that have a realistic chance of succeeding in clinical development. Service providers typically support teams in several areas:
