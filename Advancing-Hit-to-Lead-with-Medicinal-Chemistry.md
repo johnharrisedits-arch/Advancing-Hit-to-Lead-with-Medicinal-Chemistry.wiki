@@ -1,5 +1,6 @@
 # Advancing Hit to Lead with Medicinal Chemistry
-[text](https://images.pexels.com/photos/7904426/pexels-photo-7904426.jpeg)!
+
+![Advancing Hit to Lead with Medicinal Chemistry](https://www.pexels.com/photo/close-up-shot-of-medication-pills-7904426/)
 
 Medicinal chemistry has long been the backbone of drug discovery, bridging the space between biology and clinical development.
 
@@ -19,8 +20,6 @@ Medicinal chemistry is closely related to pharmaceutical chemistry. Medicinal ch
 Core Functions of Medicinal Chemistry Services
 At its core, medicinal chemistry is about refining ideas into molecules that have a realistic chance of succeeding in clinical development. Service providers typically support teams in several areas:
 
-Here is a version of your bullet-point outline with expanded detail and references to published literature.
-
 Hit-to-lead optimization: After initial screening hits are identified (for example via high-throughput screening (HTS) or virtual screening), the most promising hits are retested to confirm their activity and to exclude false positives. During hit-to-lead (H2L), chemists perform iterative cycles of design-make-test-analyze (DMTA) to adjust molecular structure. The aim is to improve binding potency, enhance selectivity for the desired target, and improve early ADME (absorption, distribution, metabolism, excretion) and safety properties. This process helps eliminate “dead-end” chemical series and focus resources on those with real potential.
 
 Lead optimization: Once a lead compound has been identified, efforts expand to optimize a broader range of properties beyond potency. This includes improving solubility, membrane permeability, metabolic stability, oral bioavailability, and minimizing toxicity. Lead optimization tries to balance pharmacological potency with the physicochemical and pharmacokinetic properties required for safe and effective administration. The final objective is a preclinical candidate that has acceptable drug-like properties, good ADME profile, target selectivity, and minimal off-target liabilities.
@@ -37,14 +36,14 @@ Modern medicinal chemistry draws on a wide range of tools that extend beyond tra
 
 Computational design methods now play an important role. Techniques such as docking, molecular dynamics, and increasingly machine learning models help chemists predict binding interactions, anticipate ADME properties, and prioritize compounds before they are synthesized. When integrated with in-house computational chemistry services, these approaches shorten design cycles, reduce the number of physical compounds needed, and allow teams to focus resources on the most promising candidates.
 
-Analytical techniques provide critical support by confirming that each compound’s purity, stability, and identity meet rigorous standards. In vitro ADME assays and early toxicity screens further enrich the data package, creating a framework that supports informed decision making at every stage.
+Analytical techniques provide critical support by confirming that each compound’s purity, stability, and identity meet rigorous standards. In vitro ADME assays and early toxicity screens further enrich the data package, creating a framework that supports informed decision-making at every stage. Specialized [analytical chemistry services](https://www.jubilantbiosys.com/services/analytical-chemistry/) may therefore be required.
 
 ## Interdisciplinary Integration
 
 Medicinal chemistry rarely operates in isolation. It works best when aligned with biology, pharmacology, and ADME sciences.
 
 Partnership with discovery biology: Discovery biology provides validated targets, mechanistic insight, and high quality assay data that guide chemists toward compounds with a clear therapeutic rationale. Bi directional feedback, with biology informing chemistry and chemistry in turn shaping biology, accelerates the identification of viable drug candidates.
-Alignment with DMPK and ADME: Close collaboration with DMPK teams ensures that data on metabolic stability, solubility, and permeability reaches medicinal chemists quickly. These findings indicate where to introduce polar groups, reduce lipophilicity, or adjust scaffolds to overcome liabilities. In combination with in vivo pharmacology, this integration reduces attrition and helps identify molecules with a balanced profile across potency, safety, and developability.
+Alignment with DMPK and ADME: [Close collaboration with DMPK teams](https://www.jubilantbiosys.com/services/adme-dmpk/) ensures that data on metabolic stability, solubility, and permeability reaches medicinal chemists quickly. These findings indicate where to introduce polar groups, reduce lipophilicity, or adjust scaffolds to overcome liabilities. In combination with in vivo pharmacology, this integration reduces attrition and helps identify molecules with a balanced profile across potency, safety, and developability.
 
 ## Phase Appropriate Medicinal Chemistry Support
 
