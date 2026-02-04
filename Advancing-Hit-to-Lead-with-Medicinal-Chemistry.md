@@ -1,6 +1,6 @@
 # Advancing Hit to Lead with Medicinal Chemistry
 
-![Advancing Hit to Lead with Medicinal Chemistry](https://www.pexels.com/photo/close-up-shot-of-medication-pills-7904426/)
+![Advancing Hit to Lead with Medicinal Chemistry](https://images.pexels.com/photos/7904426/pexels-photo-7904426.jpeg?_gl=1*1mj7m5d*_ga*NTQwMzgxMzUwLjE3NzAxODkwNjc.*_ga_8JE65Q40S6*czE3NzAxODkwNjYkbzEkZzEkdDE3NzAxODkwOTUkajMxJGwwJGgw)
 
 Medicinal chemistry has long been the backbone of drug discovery, bridging the space between biology and clinical development.
 
